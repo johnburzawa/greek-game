@@ -1,0 +1,854 @@
+{
+  "characters": {
+    "giannis": {
+      "name": "Γιάννης",
+      "note": "The player. 20, student from Chicago, the only one who speaks Greek.",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/giannis_neutral.svg",
+        "happy": "characters/giannis_happy.svg",
+        "worried": "characters/giannis_worried.svg",
+        "shocked": "characters/giannis_shocked.svg",
+        "annoyed": "characters/giannis_annoyed.svg"
+      }
+    },
+    "dad": {
+      "name": "Γιώργος (Dad)",
+      "note": "Architect, born in Βασαράς. Loses things, talks to everyone.",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/dad_neutral.svg",
+        "happy": "characters/dad_happy.svg",
+        "worried": "characters/dad_worried.svg",
+        "shocked": "characters/dad_shocked.svg",
+        "annoyed": "characters/dad_annoyed.svg"
+      }
+    },
+    "eleni": {
+      "name": "Ελένη",
+      "note": "Sister, 16. Lives on her phone; her suitcase is the running plot.",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/eleni_neutral.svg",
+        "happy": "characters/eleni_happy.svg",
+        "worried": "characters/eleni_worried.svg",
+        "shocked": "characters/eleni_shocked.svg",
+        "annoyed": "characters/eleni_annoyed.svg"
+      }
+    },
+    "pappous": {
+      "name": "Παππούς Αντώνης",
+      "note": "Grandfather, 90. Hard of hearing; asks everyone if they are married.",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/pappous_neutral.svg",
+        "happy": "characters/pappous_happy.svg",
+        "worried": "characters/pappous_worried.svg",
+        "shocked": "characters/pappous_shocked.svg",
+        "annoyed": "characters/pappous_annoyed.svg"
+      }
+    },
+    "azor": {
+      "name": "Αζόρ",
+      "note": "Grandpa's dog. Steals food, runs away.",
+      "size": [
+        400,
+        400
+      ],
+      "expressions": {
+        "happy": "characters/azor_happy.svg",
+        "alert": "characters/azor_alert.svg",
+        "sneaky": "characters/azor_sneaky.svg"
+      }
+    },
+    "mom": {
+      "name": "Λίντα (Mom)",
+      "note": "American, economist. Speaks only English; owns the map, the budget and the list.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/mom_neutral.svg",
+        "happy": "characters/mom_happy.svg",
+        "worried": "characters/mom_worried.svg",
+        "shocked": "characters/mom_shocked.svg",
+        "annoyed": "characters/mom_annoyed.svg"
+      }
+    },
+    "stelios": {
+      "name": "Στέλιος",
+      "note": "Hotel receptionist in Πλάκα. Patient; finds everything the family loses.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/stelios_neutral.svg",
+        "happy": "characters/stelios_happy.svg",
+        "worried": "characters/stelios_worried.svg",
+        "shocked": "characters/stelios_shocked.svg",
+        "annoyed": "characters/stelios_annoyed.svg"
+      }
+    },
+    "maria": {
+      "name": "Μαρία",
+      "note": "Cousin, doctor in Athens, single. Guide in Athens; speaks fast.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/maria_neutral.svg",
+        "happy": "characters/maria_happy.svg",
+        "worried": "characters/maria_worried.svg",
+        "shocked": "characters/maria_shocked.svg",
+        "annoyed": "characters/maria_annoyed.svg"
+      }
+    },
+    "nikos": {
+      "name": "Νίκος",
+      "note": "Cousin, computer-science student in Σπάρτη, engaged to Άννα. Always on the phone.",
+      "source": "Photo: twin cousin in the striped knit polo",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/nikos_neutral.svg",
+        "happy": "characters/nikos_happy.svg",
+        "worried": "characters/nikos_worried.svg",
+        "shocked": "characters/nikos_shocked.svg",
+        "annoyed": "characters/nikos_annoyed.svg"
+      }
+    },
+    "lefteris": {
+      "name": "Λευτέρης",
+      "note": "Νίκος's twin. Helps θείος Κώστας at the bakery (new character).",
+      "source": "Photo: twin cousin in the white tee",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/lefteris_neutral.svg",
+        "happy": "characters/lefteris_happy.svg",
+        "worried": "characters/lefteris_worried.svg",
+        "shocked": "characters/lefteris_shocked.svg",
+        "annoyed": "characters/lefteris_annoyed.svg"
+      }
+    },
+    "eftychia": {
+      "name": "κυρία Ευτυχία",
+      "note": "Landlady in Σπάρτη. Talks about her own family nonstop.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/eftychia_neutral.svg",
+        "happy": "characters/eftychia_happy.svg",
+        "worried": "characters/eftychia_worried.svg",
+        "shocked": "characters/eftychia_shocked.svg",
+        "annoyed": "characters/eftychia_annoyed.svg"
+      }
+    },
+    "kostas": {
+      "name": "θείος Κώστας",
+      "note": "Dad's brother, the village baker (φούρναρης).",
+      "source": "Photo: uncle with the white beard and glasses",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/kostas_neutral.svg",
+        "happy": "characters/kostas_happy.svg",
+        "worried": "characters/kostas_worried.svg",
+        "shocked": "characters/kostas_shocked.svg",
+        "annoyed": "characters/kostas_annoyed.svg"
+      }
+    },
+    "voula": {
+      "name": "θεία Βούλα",
+      "note": "Κώστας's wife. Cooks for twenty.",
+      "source": "Photo: aunt in the night selfie",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/voula_neutral.svg",
+        "happy": "characters/voula_happy.svg",
+        "worried": "characters/voula_worried.svg",
+        "shocked": "characters/voula_shocked.svg",
+        "annoyed": "characters/voula_annoyed.svg"
+      }
+    },
+    "sofia": {
+      "name": "κυρία Σοφία",
+      "note": "Village gossip, Βούλα's friend. Spreads every rumour.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/sofia_neutral.svg",
+        "happy": "characters/sofia_happy.svg",
+        "worried": "characters/sofia_worried.svg",
+        "shocked": "characters/sofia_shocked.svg",
+        "annoyed": "characters/sofia_annoyed.svg"
+      }
+    },
+    "michalis": {
+      "name": "θείος Μιχάλης",
+      "note": "Dad's other brother in Rhodes. Cook with a guest house and a taverna.",
+      "source": "Invented, family likeness to Dad",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/michalis_neutral.svg",
+        "happy": "characters/michalis_happy.svg",
+        "worried": "characters/michalis_worried.svg",
+        "shocked": "characters/michalis_shocked.svg",
+        "annoyed": "characters/michalis_annoyed.svg"
+      }
+    },
+    "rene": {
+      "name": "θεία Ρενέ",
+      "note": "Μιχάλης's wife, Γαλλίδα. Mixes French into her Greek.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/rene_neutral.svg",
+        "happy": "characters/rene_happy.svg",
+        "worried": "characters/rene_worried.svg",
+        "shocked": "characters/rene_shocked.svg",
+        "annoyed": "characters/rene_annoyed.svg"
+      }
+    },
+    "aris": {
+      "name": "Άρης",
+      "note": "Μιχάλης's son, 10, Δάφνη's twin. Follows Γιάννης everywhere.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/aris_neutral.svg",
+        "happy": "characters/aris_happy.svg",
+        "worried": "characters/aris_worried.svg",
+        "shocked": "characters/aris_shocked.svg",
+        "annoyed": "characters/aris_annoyed.svg"
+      }
+    },
+    "dafni": {
+      "name": "Δάφνη",
+      "note": "Μιχάλης's daughter, 10. Writes the taverna orders.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/dafni_neutral.svg",
+        "happy": "characters/dafni_happy.svg",
+        "worried": "characters/dafni_worried.svg",
+        "shocked": "characters/dafni_shocked.svg",
+        "annoyed": "characters/dafni_annoyed.svg"
+      }
+    },
+    "kate": {
+      "name": "Κέιτ",
+      "note": "English passenger on the ship, Μαρκ's wife.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/kate_neutral.svg",
+        "happy": "characters/kate_happy.svg",
+        "worried": "characters/kate_worried.svg",
+        "shocked": "characters/kate_shocked.svg",
+        "annoyed": "characters/kate_annoyed.svg"
+      }
+    },
+    "mark": {
+      "name": "Μαρκ",
+      "note": "English passenger, Κέιτ's husband.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/mark_neutral.svg",
+        "happy": "characters/mark_happy.svg",
+        "worried": "characters/mark_worried.svg",
+        "shocked": "characters/mark_shocked.svg",
+        "annoyed": "characters/mark_annoyed.svg"
+      }
+    },
+    "olena": {
+      "name": "Ολένα",
+      "note": "Ukrainian medical student on the ship.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/olena_neutral.svg",
+        "happy": "characters/olena_happy.svg",
+        "worried": "characters/olena_worried.svg",
+        "shocked": "characters/olena_shocked.svg",
+        "annoyed": "characters/olena_annoyed.svg"
+      }
+    },
+    "mehmet": {
+      "name": "Μεχμέτ",
+      "note": "Turkish fisherman. Turns out to know θείος Μιχάλης.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/mehmet_neutral.svg",
+        "happy": "characters/mehmet_happy.svg",
+        "worried": "characters/mehmet_worried.svg",
+        "shocked": "characters/mehmet_shocked.svg",
+        "annoyed": "characters/mehmet_annoyed.svg"
+      }
+    },
+    "katerina": {
+      "name": "κυρία Κατερίνα",
+      "note": "Baggage office, Athens airport (1.1). Has a long form to fill in.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/katerina_neutral.svg",
+        "happy": "characters/katerina_happy.svg",
+        "worried": "characters/katerina_worried.svg",
+        "shocked": "characters/katerina_shocked.svg",
+        "annoyed": "characters/katerina_annoyed.svg"
+      }
+    },
+    "petros": {
+      "name": "κύριος Πέτρος",
+      "note": "Baggage office, the morning after (R1.1).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/petros_neutral.svg",
+        "happy": "characters/petros_happy.svg",
+        "worried": "characters/petros_worried.svg",
+        "shocked": "characters/petros_shocked.svg",
+        "annoyed": "characters/petros_annoyed.svg"
+      }
+    },
+    "officer": {
+      "name": "αστυνομικός",
+      "note": "Police officer in Πλάκα (R1.3, R1.4).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/officer_neutral.svg",
+        "happy": "characters/officer_happy.svg",
+        "worried": "characters/officer_worried.svg",
+        "shocked": "characters/officer_shocked.svg",
+        "annoyed": "characters/officer_annoyed.svg"
+      }
+    },
+    "ticket_seller": {
+      "name": "ταμίας",
+      "note": "Ticket seller in a hurry: ΚΤΕΛ (2.1) and the port (4.1).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/ticket_seller_neutral.svg",
+        "happy": "characters/ticket_seller_happy.svg",
+        "worried": "characters/ticket_seller_worried.svg",
+        "shocked": "characters/ticket_seller_shocked.svg",
+        "annoyed": "characters/ticket_seller_annoyed.svg"
+      }
+    },
+    "zoi": {
+      "name": "κυρία Ζωή",
+      "note": "Third-floor lawyer whose flat the family walks into (R2.2).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/zoi_neutral.svg",
+        "happy": "characters/zoi_happy.svg",
+        "worried": "characters/zoi_worried.svg",
+        "shocked": "characters/zoi_shocked.svg",
+        "annoyed": "characters/zoi_annoyed.svg"
+      }
+    },
+    "priest": {
+      "name": "ο παπάς",
+      "note": "The village priest (3.2, R3.3).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/priest_neutral.svg",
+        "happy": "characters/priest_happy.svg",
+        "worried": "characters/priest_worried.svg",
+        "shocked": "characters/priest_shocked.svg",
+        "annoyed": "characters/priest_annoyed.svg"
+      }
+    },
+    "shopkeeper": {
+      "name": "μανάβης",
+      "note": "Greengrocer and other shopkeepers in Σπάρτη (2.3).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/shopkeeper_neutral.svg",
+        "happy": "characters/shopkeeper_happy.svg",
+        "worried": "characters/shopkeeper_worried.svg",
+        "shocked": "characters/shopkeeper_shocked.svg",
+        "annoyed": "characters/shopkeeper_annoyed.svg"
+      }
+    },
+    "pharmacist": {
+      "name": "Κατερίνα η φαρμακοποιός",
+      "note": "Village pharmacist. Grandpa invites her to the secret engagement ending.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/pharmacist_neutral.svg",
+        "happy": "characters/pharmacist_happy.svg",
+        "worried": "characters/pharmacist_worried.svg",
+        "shocked": "characters/pharmacist_shocked.svg",
+        "annoyed": "characters/pharmacist_annoyed.svg"
+      }
+    },
+    "tourist": {
+      "name": "Γερμανός τουρίστας",
+      "note": "German hiker trying out his Greek (2.4, 3.2).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/tourist_neutral.svg",
+        "happy": "characters/tourist_happy.svg",
+        "worried": "characters/tourist_worried.svg",
+        "shocked": "characters/tourist_shocked.svg",
+        "annoyed": "characters/tourist_annoyed.svg"
+      }
+    },
+    "kid": {
+      "name": "παιδί",
+      "note": "Village child buying bread (3.2).",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/kid_neutral.svg",
+        "happy": "characters/kid_happy.svg",
+        "worried": "characters/kid_worried.svg",
+        "shocked": "characters/kid_shocked.svg",
+        "annoyed": "characters/kid_annoyed.svg"
+      }
+    },
+    "sailor": {
+      "name": "ναύτης",
+      "note": "Ship crew: the gangway in 4.1 and the wrong ship in R4.1.",
+      "source": "Invented",
+      "size": [
+        400,
+        480
+      ],
+      "expressions": {
+        "neutral": "characters/sailor_neutral.svg",
+        "happy": "characters/sailor_happy.svg",
+        "worried": "characters/sailor_worried.svg",
+        "shocked": "characters/sailor_shocked.svg",
+        "annoyed": "characters/sailor_annoyed.svg"
+      }
+    }
+  },
+  "backgrounds": {
+    "3.1": {
+      "file": "backgrounds/bg_3-1_vasaras_evening.svg",
+      "size": [
+        1920,
+        1080
+      ],
+      "safe_area": "keep the bottom 380px free for the narration and exercise panel",
+      "scenes": [
+        "3.1"
+      ],
+      "chapter": 3,
+      "time": "evening",
+      "notes": "grandpa's village, bell tower; drawn by build_assets.py"
+    },
+    "1.1": {
+      "file": "backgrounds/bg_1-1_airport_baggage.svg",
+      "chapter": 1,
+      "time": "midday",
+      "notes": "baggage office, empty carousel",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R1.1": {
+      "file": "backgrounds/bg_R1-1_baggage_office.svg",
+      "chapter": 1,
+      "time": "morning",
+      "notes": "same office next morning, lost & found shelf",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "1.2": {
+      "file": "backgrounds/bg_1-2_hotel_lobby.svg",
+      "chapter": 1,
+      "time": "night",
+      "notes": "hotel «Ακρόπολη» reception, key board by floor",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R1.2": {
+      "file": "backgrounds/bg_R1-2_hotel_lobby_night.svg",
+      "chapter": 1,
+      "time": "late night",
+      "notes": "darker lobby; the sofas for the fail outcome",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "1.3": {
+      "file": "backgrounds/bg_1-3_plaka_evening.svg",
+      "chapter": 1,
+      "time": "evening",
+      "notes": "Plaka lane, café tables, floodlit Acropolis",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R1.3": {
+      "file": "backgrounds/bg_R1-3_police_station.svg",
+      "chapter": 1,
+      "time": "night",
+      "notes": "police station, 23:05 on the clock",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "1.4": {
+      "file": "backgrounds/bg_1-4_hotel_room_morning.svg",
+      "chapter": 1,
+      "time": "morning",
+      "notes": "hotel room, open suitcases, balcony view",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R1.4": {
+      "file": "backgrounds/bg_R1-4_police_desk.svg",
+      "chapter": 1,
+      "time": "morning",
+      "notes": "police desk for the passport report",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "2.1": {
+      "file": "backgrounds/bg_2-1_ktel_station.svg",
+      "chapter": 2,
+      "time": "day",
+      "notes": "KTEL station, departures board, kiosk",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R2.1": {
+      "file": "backgrounds/bg_R2-1_motorway.svg",
+      "chapter": 2,
+      "time": "day",
+      "notes": "inside the car, motorway sign to Πάτρα",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "2.2": {
+      "file": "backgrounds/bg_2-2_sparti_apartment.svg",
+      "chapter": 2,
+      "time": "rainy day",
+      "notes": "third-floor landing, doors Γ1 Γ2 Γ3, broken lift",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R2.2": {
+      "file": "backgrounds/bg_R2-2_wrong_apartment.svg",
+      "chapter": 2,
+      "time": "rainy day",
+      "notes": "κυρία Ζωή's living room",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "2.3": {
+      "file": "backgrounds/bg_2-3_sparti_shops.svg",
+      "chapter": 2,
+      "time": "cloudy day",
+      "notes": "φούρνος, μανάβικο, φαρμακείο, περίπτερο, souvlaki grill",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "2.4": {
+      "file": "backgrounds/bg_2-4_taygetos_trail.svg",
+      "chapter": 2,
+      "time": "morning",
+      "notes": "pine path, chapel on the ridge",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R2.4": {
+      "file": "backgrounds/bg_R2-4_taygetos_rain.svg",
+      "chapter": 2,
+      "time": "rain",
+      "notes": "same path in rain and mist",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "3.2": {
+      "file": "backgrounds/bg_3-2_bakery.svg",
+      "chapter": 3,
+      "time": "morning",
+      "notes": "bakery; price board matches 3.2 (bread 1 €, τυρόπιτα 2 €)",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "3.3": {
+      "file": "backgrounds/bg_3-3_sunday_table.svg",
+      "chapter": 3,
+      "time": "midday",
+      "notes": "long table under the whitewashed arch",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R3.3": {
+      "file": "backgrounds/bg_R3-3_kafeneio.svg",
+      "chapter": 3,
+      "time": "afternoon",
+      "notes": "inside Καφενείο Ρυθμός",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "3.4": {
+      "file": "backgrounds/bg_3-4_village_square.svg",
+      "chapter": 3,
+      "time": "afternoon",
+      "notes": "plane trees, church, kafeneio tables",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R3.4": {
+      "file": "backgrounds/bg_R3-4_village_night.svg",
+      "chapter": 3,
+      "time": "midnight",
+      "notes": "moonlight and a flashlight beam",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "4.1": {
+      "file": "backgrounds/bg_4-1_piraeus_port.svg",
+      "chapter": 4,
+      "time": "day",
+      "notes": "gates Ε1 (Κρήτη) and Ε2 (Δωδεκάνησα), as in 4.1",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "R4.1": {
+      "file": "backgrounds/bg_R4-1_wrong_ship.svg",
+      "chapter": 4,
+      "time": "day",
+      "notes": "ship lounge, screen says ΗΡΑΚΛΕΙΟ",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "4.2": {
+      "file": "backgrounds/bg_4-2_ship_deck.svg",
+      "chapter": 4,
+      "time": "day",
+      "notes": "deck, benches, lifeboat",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "4.3": {
+      "file": "backgrounds/bg_4-3_guesthouse.svg",
+      "chapter": 4,
+      "time": "day",
+      "notes": "three floors, bougainvillea, pebble mosaic",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "4.4": {
+      "file": "backgrounds/bg_4-4_taverna_night.svg",
+      "chapter": 4,
+      "time": "night",
+      "notes": "tables numbered 1-4; friends sit at table 3",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "5": {
+      "file": "backgrounds/bg_5_rhodes_sunset_beach.svg",
+      "chapter": 4,
+      "time": "sunset",
+      "notes": "finale, postcard scene",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "card_ch1": {
+      "file": "backgrounds/card_ch1_athens.svg",
+      "chapter": 1,
+      "time": "golden hour",
+      "notes": "title card; left 55% kept calm for the title",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "card_ch2": {
+      "file": "backgrounds/card_ch2_sparti.svg",
+      "chapter": 2,
+      "time": "cloudy day",
+      "notes": "title card; left 55% kept calm for the title",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "card_ch3": {
+      "file": "backgrounds/card_ch3_vasaras.svg",
+      "chapter": 3,
+      "time": "sunset",
+      "notes": "title card; left 55% kept calm for the title",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    "card_ch4": {
+      "file": "backgrounds/card_ch4_rhodes.svg",
+      "chapter": 4,
+      "time": "day",
+      "notes": "title card; left 55% kept calm for the title",
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "icons": {
+    "euro": "icons/euro.svg",
+    "mood": "icons/mood.svg",
+    "battery": "icons/battery.svg",
+    "suitcase": "icons/suitcase.svg",
+    "passport": "icons/passport.svg",
+    "village": "icons/village.svg",
+    "azor": "icons/azor.svg",
+    "rumor": "icons/rumor.svg",
+    "friends": "icons/friends.svg",
+    "star": "icons/star.svg"
+  },
+  "screens": "screens.html (HTML/CSS for every game screen; classes in game-ui.css)"
+}

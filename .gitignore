@@ -1,0 +1,5 @@
+# Working files that are not part of the playable game
+tools/
+content/source/
+CHANGES.md
+.DS_Store

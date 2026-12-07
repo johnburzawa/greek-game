@@ -1,0 +1,45 @@
+/* Το χάος του Γιάννη — design tokens
+   Look: "summer postcard" modern cartoon. Whitewash panels, Aegean blue for
+   actions, olive green for success, terracotta only for mistakes.
+   Fonts: Commissioner (UI, headings) and Literata (narration, postcard).
+   Both include Greek with accents. */
+@import url("https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap");
+
+:root {
+  /* core palette */
+  --aegean: #1F6FA8;        /* buttons, links, ★ key line */
+  --aegean-deep: #134B73;   /* pressed, headings on light */
+  --aegean-tint: #DCEBF5;
+  --olive: #5E8C3A;         /* correct, progress, nature */
+  --olive-deep: #3E6427;
+  --olive-tint: #E4EED8;
+  --whitewash: #FBFAF6;     /* panels, text on dark */
+  --stone: #EADFC8;         /* paper, postcard, secondary panels */
+  --terracotta: #C8553D;    /* wrong answer, «Accent!», disaster */
+  --terracotta-tint: #F7DED6;
+  --sunset: #F2A65A;        /* highlights, outcome B */
+  --sunset-tint: #FCEBD6;
+  --gold: #F2C14E;          /* stars, euros */
+  --sea: #2FA7A3;           /* Rhodes chapter accent */
+  --ink: #22332B;           /* all outlines and body text */
+  --ink-soft: #55665C;
+
+  /* chapter light: sky gradient top → horizon */
+  --ch1-athens:  linear-gradient(#4E9AD6, #BFE0F2);   /* bright midday */
+  --ch2-sparti:  linear-gradient(#7E98A8, #D5E2D2);   /* green, rainy */
+  --ch3-vasaras: linear-gradient(#5E93C2, #F6C9A2 72%, #F4A877); /* golden evening */
+  --ch4-rhodes:  linear-gradient(#2E8FC0, #9EE0DA);   /* turquoise */
+
+  /* type */
+  --font-ui: "Commissioner", "Segoe UI", system-ui, sans-serif;
+  --font-story: "Literata", Georgia, "Times New Roman", serif;
+  --fs-xs: 0.75rem; --fs-sm: 0.875rem; --fs-md: 1rem; --fs-lg: 1.25rem;
+  --fs-xl: 1.625rem; --fs-2xl: 2.25rem; --fs-3xl: 3.25rem;
+
+  /* shape */
+  --outline: 3px solid var(--ink);   /* every panel and button has an ink outline */
+  --radius-sm: 10px; --radius-md: 16px; --radius-lg: 24px;
+  --shadow-pop: 0 5px 0 var(--ink);  /* flat "sticker" drop, no blur */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px;
+}
