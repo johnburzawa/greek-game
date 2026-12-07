@@ -4,13 +4,17 @@ HTML/JS version of the Greek A1 story game. No build step and no internet needed
 
 ## Play
 
-Serve the folder and open it in a browser (some browsers block scripts on plain `file://`):
+**▶ Play online: https://johnburzawa.github.io/greek-game/**
+
+You need a Greek keyboard layout to type the answers.
+
+To run it on your own computer instead, serve the folder from inside it and go to http://localhost:8765:
 
 ```bash
-python3 -m http.server 8765 --directory "/Users/johnburzawa/CCA of A Presentation/greek-game"
+python3 -m http.server 8765
 ```
 
-Then go to http://localhost:8765. Progress saves in the browser after every answer; **Συνέχεια** on the title screen resumes.
+Progress saves in the browser after every answer; **Συνέχεια** on the title screen resumes.
 
 **Κεφάλαια** on the title screen (or **☰** during play) opens a scene picker: jump to any scene, recovery scene, chapter start or the finale. Jumping keeps the current trip state (money, mood, suitcase…), and the picker shows your last result for each scene.
 
